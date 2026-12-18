@@ -1,6 +1,6 @@
 # Hi, I'm Suprada Zunjarwad 👋
 
-🎓 Information Science & Engineering student at **Bangalore Institute of Technology, Bengaluru**
+🎓 Computer Science & Engineering student at **Bangalore Institute of Technology, Bengaluru**
 
 I'm interested in **Python, AI/ML, IoT, software development, and open source**.
 
